@@ -1,0 +1,13 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Routing Rules
+
+- Centralized Routing: Manage application routes in a central location to a dedicated Router.jsx component. 
+- Lazy Loading: Use React.lazy and Suspense to lazy-load components for routes, improving initial load times. 
+- Route Guards: Implement logic to protect routes based on authentication or authorization (e.g., using a custom hook or higher-order component). 
+- Nested Routes: Design routes to reflect the application's hierarchy, allowing for nested UI. 
+
+- Consistent Path Naming: Use clear and consistent URL paths. 

@@ -1,0 +1,21 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Testing Rules
+
+- Jest and React Testing Library: Use Jest as the test runner and React Testing Library for testing React components. React Testing Library encourages testing components as users would interact with them. 
+
+- Unit Tests: Write unit tests for pure functions, custom hooks, and utility functions. 
+
+- Component Tests: Write tests for React components to ensure they render correctly, respond to user interactions, and display data as expected. Focus on component behaviour rather than internal implementation details. 
+
+- Integration Tests: Test the interaction between multiple components or between components and services. 
+
+- End-to-End (E2E) Tests: Use tools like Cypress or Playwright for critical user flows to ensure the entire application works as expected from a user's perspective. 
+
+- Mock Dependencies: Mock external dependencies (API calls, third-party libraries) during testing to ensure tests are fast, reliable, and isolated. 
+
+
+- Code Coverage: Aim for a high code coverage percentage (e.g., 80% minimum) to ensure adequate test coverage. 

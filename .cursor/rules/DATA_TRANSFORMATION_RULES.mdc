@@ -1,0 +1,12 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Data Transformation Rules
+
+- Pure Functions: functions should be pure: given the same input, they always return the same output and have no side effects. 
+- Utility Files: Group related transformation functions in dedicated utility files (e.g., dateUtils.js, stringUtils.js). 
+- Direct in Render: For simple transformations, perform them directly within JSX. 
+
+- Custom Hooks: For more complex, reusable transformations that might involve state or effects, consider a custom hook.

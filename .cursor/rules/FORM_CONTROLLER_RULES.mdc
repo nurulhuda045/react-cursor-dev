@@ -1,0 +1,17 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Form Controller Rules
+
+- Library Choice: Use react-hook-form for managing form state and submissions due to its performance benefits (minimal re-renders) and simplified API.
+- Schema Validation: Use zod for defining robust and reusable validation schemas. This provides strong typing and clear error messages.
+- Resolver Integration: Integrate zod with react-hook-form using @hookform/resolvers/zod to automatically apply schema validation.
+- Controlled vs. Uncontrolled: react-hook-form primarily promotes an "uncontrolled" approach for inputs using the register prop, which can improve performance. For custom components or specific needs, you can use controlled components with Controller.
+- Error Display: Clearly display validation error messages to the user, ideally next to the respective input fields.
+- Submission Handling: Implement onSubmit functions that are asynchronous to handle API calls or other side effects. Use isSubmitting to disable the submit button during submission.
+- Form Reset: Reset form fields after successful submission using reset() from useForm.
+- Accessibility: Ensure form elements have proper label associations and provide clear feedback for validation errors.
+
+

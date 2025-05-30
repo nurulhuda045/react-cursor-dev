@@ -1,0 +1,21 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+
+# Component Rules
+
+- Functional Components: Always use functional components.
+- File Naming: Use PascalCase for component filenames (e.g., UserProfile.jsx, PrimaryButton.jsx).
+- Component Naming: Use PascalCase for component function names (e.g., function UserProfile()).
+- Grouping: Group components by feature or domain, or by type (e.g., components/common, components/forms).
+- Single Responsibility: Components should do one thing well. Avoid bloated components; split them into smaller, more focused ones.
+- Props for Communication: Pass data down to child components using props.
+- Event Handlers for Child-to-Parent: Pass functions as props for child components to communicate events back to parents.
+- State Management: Use useState or useReducer for local component state. For shared state, consider Context API or Zustand.
+- Lifecycle with useEffect: Manage side effects (data fetching, subscriptions, DOM manipulation) using the useEffect hook. Be mindful of dependency arrays.
+- Conditional Rendering: Use if/else, ternary operators, or logical && for rendering different UI based on conditions.
+- List Rendering: Use map() for rendering lists and always provide a unique key prop for each item.
+- Smart/Container vs. Dumb/Presentational: Distinguish between components that handle logic and data fetching (smart/container) and those that only render UI based on props (dumb/presentational).
+- Memoization: Use React.memo, useCallback, and useMemo to optimize re-renders for performance-critical components.

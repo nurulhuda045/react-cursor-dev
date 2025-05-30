@@ -1,0 +1,91 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+# General
+
+- Component-based Architecture: Break down the UI into small, reusable components.
+- Functional Components & Hooks: Prefer functional components over class components and leverage React Hooks (useState, useEffect, useContext, useCallback, useMemo, useRef, custom hooks) for state, lifecycle, and reusable logic.
+- Composition over Inheritance: Favor component composition for sharing behavior and UI elements.
+
+- Single Responsibility Principle: Each component, hook, or utility - should have a single, well-defined responsibility.
+
+- Naming Conventions: Follow consistent naming for files, components, and variables.
+
+- Barrel Exports (index.js): Use index.js files within directories to create cleaner import paths (e.g., import { Button } from '@/components/buttons';).
+
+- Keep App.jsx Lean: The main App.jsx component should primarily handle routing and top-level layout, delegating complex logic to sub-components.
+
+- Consistent Indentation: Ensure code blocks are consistently indented (e.g., 2 or 4 spaces).
+
+
+
+# Variable Names
+
+- Descriptive and Intention-Revealing: Use names that clearly indicate the variable's purpose (e.g., isLoading, userProfileData).
+- Avoid Single-Letter Names: Except for loop counters (i, j).
+- CamelCase for JavaScript Variables: myVariableName.
+- PascalCase for Component Names: UserProfile, PrimaryButton.
+
+
+
+# Comments
+
+- Explain Complex Logic: Add comments for non-obvious code, complex algorithms, or business rules.
+- Concise and To the Point: Keep comments brief and relevant.
+- Avoid Trivial Comments: Do not comment on self-explanatory code (e.g., // Increment counter).
+- JSDoc: Use JSDoc for documenting utility functions, and custom hooks, especially for props, parameters, and return values.
+
+
+
+# State Management
+- React Context API: Use for simpler, application-wide state that doesn't change frequently (e.g., theme, authentication status).
+- Redux Toolkit: Consider for more complex global state management, especially when state needs to be updated by many components or has complex asynchronous flows.
+- useState and useReducer: For local component state. useReducer is preferred for more complex state logic or when the next state depends on the previous one.
+- Predictable and Traceable: Ensure state changes are predictable and easy to trace, avoiding direct mutations of state objects.
+
+
+
+# Performance Optimization
+- React.memo: Memoize functional components to prevent re-renders when props haven't changed.
+- useCallback and useMemo: Memoize functions and values to prevent unnecessary re-creations and optimize child component re-renders.
+- Lazy Loading with React.lazy and Suspense: Implement code splitting at the route or component level to reduce initial bundle size.
+- Debouncing/Throttling: Apply to event handlers (e.g., search inputs, scroll events) to limit function calls.
+
+
+
+# Error Handling
+- Error Boundaries: Implement React Error Boundaries to gracefully catch JavaScript errors anywhere in their child component tree, log them, and display a fallback UI.
+- try...catch in Effects and Async Operations: Wrap asynchronous operations (e.g., fetch calls in useEffect) and other potentially error-prone logic in try...catch blocks.
+- Centralized Error Logging: Use a dedicated logging service or utility to log errors to a monitoring system.
+- User-Friendly Messages: Display clear and helpful error messages to the user.
+
+
+
+# Logging
+- Structured Logging: Log errors and important events using a structured approach for easier analysis.
+- Avoid console.log in Production: Use a logging framework or utility that can be configured to disable console.log in production builds.
+- Contextual Information: Include relevant context (e.g., userId, componentName, error details) in logs.
+
+
+
+# Styles
+- Use component specific stylesheets
+- Use BEM naming convention
+- Use tokens for consistent theming across stylesheet
+- Create global variables for colors, spacing, etc.
+- Create reusable mixins for common styles
+- Use SCSS nesting for organization
+- Limit nesting to 3 levels
+- Use variables for all colors and spacing
+
+
+
+# Accessibility (A11y)
+- Semantic HTML: Use appropriate HTML5 semantic elements (<header>, <nav>, <main>, <button>, <input>, etc.) to convey meaning to assistive technologies.
+- ARIA Attributes: Use ARIA attributes (aria-label, aria-describedby, role, tabindex) when semantic HTML alone isn't sufficient.
+- Keyboard Navigation: Ensure all interactive elements are reachable and operable via keyboard (Tab, Shift+Tab, Enter, Space).
+- Focus Management: Manage focus appropriately, especially after UI changes (e.g., opening modals, navigating pages).
+
+- Contrast Ratios: Ensure sufficient color contrast for text and interactive elements.

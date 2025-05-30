@@ -1,0 +1,20 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Services Rules
+
+
+- Single Responsibility: Each service/utility/hook should focus on a specific domain or task (e.g., userService.js for user-related API calls, useAuth.js for authentication logic). 
+
+- Asynchronous Operations: Use async/await with Axios for API calls. 
+
+- Error Handling: Implement robust error handling within services/utilities, often re-throwing errors for components to catch and display. 
+
+- Return Promises/Data: Functions should return promises or the resolved data, allowing components to handle loading and error states. 
+
+- Custom Hooks for Reusable Logic: Encapsulate stateful logic and side effects into custom hooks. 
+
+
+- Dependency Injection (Implicit): Pass dependencies as arguments to functions or as parameters to custom hooks. 
