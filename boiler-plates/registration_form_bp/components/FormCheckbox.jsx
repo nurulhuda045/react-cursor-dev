@@ -5,7 +5,9 @@ const FormCheckbox = ({ label, name, register, error }) => {
     <div className="form-field">
       <div className="checkbox-group">
         <input
+          className="input-checkbox"
           type="checkbox"
+          // style={{width: 'auto', marginBottom: '0.5rem'}}
           id={name}
           {...register(name)}
           aria-invalid={error ? 'true' : 'false'}

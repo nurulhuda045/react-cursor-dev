@@ -69,6 +69,15 @@
   margin-bottom: 1rem;
 }
 
+.form-field--full-width {
+  grid-column: 1 / -1;
+}
+
+.input-checkbox {
+  margin-bottom: 0.5rem !important;
+  width: auto !important;
+}
+
 .form-field label {
   display: block;
   margin-bottom: 0.5rem;

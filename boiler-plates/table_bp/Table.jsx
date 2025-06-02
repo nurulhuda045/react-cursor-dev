@@ -59,9 +59,9 @@ export const TableBody = ({ children, className = '' }) => {
   );
 };
 
-export const TableRow = ({ children, className = '' }) => {
+export const TableRow = ({ children, onClick, className = '' }) => {
   return (
-    <tr className={`table-row ${className}`}>
+    <tr role='button' onClick={onClick} className={`table-row ${className}`}>
       {children}
     </tr>
   );

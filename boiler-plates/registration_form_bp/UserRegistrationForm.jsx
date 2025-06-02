@@ -19,7 +19,7 @@ const registrationSchema = z.object({
   gender: z.enum(['male', 'female', 'other'], {
     required_error: 'Please select a gender',
   }),
-  dateOfBirth: z.date({
+  dateOfBirth: z.string({
     required_error: 'Please select your date of birth',
   }),
   phoneNumber: z.string().min(10, 'Phone number must be at least 10 digits'),
@@ -41,7 +41,7 @@ const countries = [
   // Add more countries as needed
 ];
 
-const UserRegistrationForm = () => {
+const UserRegistrationForm = ({onSuccess}) => {
   const {
     register,
     handleSubmit,
@@ -59,6 +59,7 @@ const UserRegistrationForm = () => {
     try {
       // Handle form submission
       console.log('Form data:', data);
+      onSuccess(data)
       // Add your API call here
     } catch (error) {
       console.error('Form submission error:', error);
@@ -144,21 +145,22 @@ const UserRegistrationForm = () => {
             register={register}
             error={errors.country}
           />
+          <div className="form-field--full-width">
+            <FormTextArea
+              label="About"
+              name="about"
+              register={register}
+              error={errors.about}
+              placeholder="Tell us about yourself"
+            />
 
-          <FormTextArea
-            label="About"
-            name="about"
-            register={register}
-            error={errors.about}
-            placeholder="Tell us about yourself"
-          />
-
-          <FormCheckbox
-            label="I agree to the Terms and Conditions"
-            name="termsAndConditions"
-            register={register}
-            error={errors.termsAndConditions}
-          />
+            <FormCheckbox
+              label="I agree to the Terms and Conditions"
+              name="termsAndConditions"
+              register={register}
+              error={errors.termsAndConditions}
+            />
+          </div>
         </div>
 
         <button
